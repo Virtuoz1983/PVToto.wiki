@@ -1,8 +1,10 @@
 1) Create table for storing all data from http://www.marathontotoservice.com/sttot/HistoryTotal17/HistoryTotalsMT.xls
+
 question:
 answer:
 
 2) Create SSIS package for loading\reloading this data use project deployment model
+
 question:
 answer:
 
